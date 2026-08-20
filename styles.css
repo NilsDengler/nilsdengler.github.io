@@ -98,6 +98,32 @@ main, footer {
 .contact-list dd { margin: .12rem 0 0; overflow-wrap: anywhere; }
 .contact-list a { text-decoration: none; }
 .contact-list a:hover { text-decoration: underline; }
+.profile-links {
+  margin-top: .4rem !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem .65rem;
+}
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  color: var(--green-700);
+  font-size: .8rem;
+}
+.profile-links svg {
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 auto;
+  fill: currentColor;
+}
+.profile-links .orcid-icon circle { fill: currentColor; }
+.profile-links .orcid-icon text {
+  fill: white;
+  font-family: Arial, sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+}
 
 .profile-content { max-width: 720px; }
 .section-label {
