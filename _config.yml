@@ -1,0 +1,10 @@
+title: Nils Dengler
+description: Postdoctoral researcher in robot learning, active perception, and intelligent manipulation.
+url: "https://nideng.github.io"
+baseurl: ""
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
